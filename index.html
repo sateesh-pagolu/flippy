@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Flip the alphabet cards from A to Z and discover a picture behind every letter.">
+  <title>Flippy: Alphabet Cards</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔤</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Flippy</h1>
+    <p>Tap a letter to see what's behind it!</p>
+    <div class="controls">
+      <button type="button" id="shuffle">Shuffle</button>
+      <button type="button" id="order">A to Z</button>
+      <button type="button" id="reset">Flip all back</button>
+      <button type="button" id="sound">Sound: on</button>
+    </div>
+  </header>
+  <main id="grid" aria-label="Alphabet cards"></main>
+  <noscript>Please turn on JavaScript to play with the cards.</noscript>
+  <script src="script.js"></script>
+</body>
+</html>
